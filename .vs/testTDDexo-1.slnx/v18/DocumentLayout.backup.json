@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DDBA94CF-79D2-4700-8AFB-E7CB43B84EE3}|Fibonacci.Tests\\Fibonacci.Tests.csproj|c:\\users\\administrateur\\documents\\exercices\\git\\testtddexo-1\\fibonacci.tests\\fibonnacitest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBA94CF-79D2-4700-8AFB-E7CB43B84EE3}|Fibonacci.Tests\\Fibonacci.Tests.csproj|solutionrelative:fibonacci.tests\\fibonnacitest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBA94CF-79D2-4700-8AFB-E7CB43B84EE3}|Fibonacci.Tests\\Fibonacci.Tests.csproj|c:\\users\\administrateur\\documents\\exercices\\git\\testtddexo-1\\fibonacci.tests\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBA94CF-79D2-4700-8AFB-E7CB43B84EE3}|Fibonacci.Tests\\Fibonacci.Tests.csproj|solutionrelative:fibonacci.tests\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{642680C1-B6D5-4107-95A4-B8A55592614D}|Fibonnaci\\Fibonnaci.csproj|c:\\users\\administrateur\\documents\\exercices\\git\\testtddexo-1\\fibonnaci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{642680C1-B6D5-4107-95A4-B8A55592614D}|Fibonnaci\\Fibonnaci.csproj|solutionrelative:fibonnaci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B3732DDB-F8F4-9951-82A2-BADB0C997846}|gradingCalculator.Tests\\gradingCalculator.Tests.csproj|c:\\users\\administrateur\\documents\\exercices\\git\\testtddexo-1\\gradingcalculator.tests\\gradingcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B3732DDB-F8F4-9951-82A2-BADB0C997846}|gradingCalculator.Tests\\gradingCalculator.Tests.csproj|solutionrelative:gradingcalculator.tests\\gradingcalculatortest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -26,11 +38,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "FibonnaciTest.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\Fibonacci.Tests\\FibonnaciTest.cs",
+              "RelativeDocumentMoniker": "Fibonacci.Tests\\FibonnaciTest.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\Fibonacci.Tests\\FibonnaciTest.cs",
+              "RelativeToolTip": "Fibonacci.Tests\\FibonnaciTest.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:59:37.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\Fibonacci.Tests\\Test1.cs",
+              "RelativeDocumentMoniker": "Fibonacci.Tests\\Test1.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\Fibonacci.Tests\\Test1.cs",
+              "RelativeToolTip": "Fibonacci.Tests\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:57:30.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\Fibonnaci\\Program.cs",
+              "RelativeDocumentMoniker": "Fibonnaci\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\Fibonnaci\\Program.cs",
+              "RelativeToolTip": "Fibonnaci\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T14:56:55.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "MSTestSettings.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\gradingCalculator.Tests\\MSTestSettings.cs",
               "RelativeDocumentMoniker": "gradingCalculator.Tests\\MSTestSettings.cs",
@@ -38,25 +89,24 @@
               "RelativeToolTip": "gradingCalculator.Tests\\MSTestSettings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T10:52:55.697Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-25T10:52:55.697Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "gradingCalculatorTest.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\gradingCalculator.Tests\\gradingCalculatorTest.cs",
               "RelativeDocumentMoniker": "gradingCalculator.Tests\\gradingCalculatorTest.cs",
               "ToolTip": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\gradingCalculator.Tests\\gradingCalculatorTest.cs",
               "RelativeToolTip": "gradingCalculator.Tests\\gradingCalculatorTest.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAcwCcAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwDUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-25T10:52:22.546Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "GradingCalculator.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\testTDDexo-1\\GradingCalculator.cs",
               "RelativeDocumentMoniker": "testTDDexo-1\\GradingCalculator.cs",
@@ -64,12 +114,11 @@
               "RelativeToolTip": "testTDDexo-1\\GradingCalculator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T10:49:51.927Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-25T10:49:51.927Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrateur\\Documents\\exercices\\git\\testTDDexo-1\\testTDDexo-1\\Program.cs",
               "RelativeDocumentMoniker": "testTDDexo-1\\Program.cs",
@@ -77,8 +126,7 @@
               "RelativeToolTip": "testTDDexo-1\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T10:47:31.245Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-25T10:47:31.245Z"
             }
           ]
         }

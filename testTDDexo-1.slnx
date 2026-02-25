@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="Fibonacci.Tests/Fibonacci.Tests.csproj" Id="ddba94cf-79d2-4700-8afb-e7cb43b84ee3" />
+  <Project Path="Fibonnaci/Fibonnaci.csproj" Id="642680c1-b6d5-4107-95a4-b8a55592614d" />
   <Project Path="gradingCalculator.Tests/gradingCalculator.Tests.csproj" />
   <Project Path="testTDDexo-1/gradingCalculator.csproj" />
 </Solution>

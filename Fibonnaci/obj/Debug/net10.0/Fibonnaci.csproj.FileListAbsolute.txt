@@ -1,0 +1,15 @@
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\bin\Debug\net10.0\Fibonnaci.exe
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\bin\Debug\net10.0\Fibonnaci.deps.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\bin\Debug\net10.0\Fibonnaci.runtimeconfig.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\bin\Debug\net10.0\Fibonnaci.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\bin\Debug\net10.0\Fibonnaci.pdb
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.AssemblyInfoInputs.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.AssemblyInfo.cs
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.sourcelink.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\refint\Fibonnaci.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.pdb
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\Fibonnaci.genruntimeconfig.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\Fibonnaci\obj\Debug\net10.0\ref\Fibonnaci.dll

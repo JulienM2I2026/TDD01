@@ -12,3 +12,4 @@ C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\De
 C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.pdb
 C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.genruntimeconfig.cache
 C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\ref\gradingCalculator.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.sourcelink.json

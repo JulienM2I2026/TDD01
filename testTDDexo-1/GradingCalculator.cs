@@ -9,7 +9,13 @@ namespace gradingCalculator
         public int Score { get; set; }
         public int AttendancePercentage { get; set; }
 
-        public char GetGrade(int Score, int AttendancePercentage)
+        public GradingCalculator(int score, int attendancePercentage)
+        {
+            Score = score;
+            AttendancePercentage = attendancePercentage;
+        }
+
+        public char GetGrade()
         {
             if (Score > 90 && AttendancePercentage > 70) return 'A';
             else if (Score > 80 && AttendancePercentage > 60) return 'B';

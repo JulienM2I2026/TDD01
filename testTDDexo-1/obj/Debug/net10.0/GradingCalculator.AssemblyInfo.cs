@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("gradingCalculator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c010aa26df812052609beba833529a5fe5b80c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("gradingCalculator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("gradingCalculator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

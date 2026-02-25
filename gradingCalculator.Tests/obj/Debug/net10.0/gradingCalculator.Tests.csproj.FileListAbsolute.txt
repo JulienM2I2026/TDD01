@@ -273,3 +273,4 @@ C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\gradingCalculator.T
 C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\gradingCalculator.Tests\obj\Debug\net10.0\gradingCalculator.Tests.pdb
 C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\gradingCalculator.Tests\obj\Debug\net10.0\gradingCalculator.Tests.genruntimeconfig.cache
 C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\gradingCalculator.Tests\obj\Debug\net10.0\ref\gradingCalculator.Tests.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\gradingCalculator.Tests\obj\Debug\net10.0\gradingCalculator.Tests.sourcelink.json

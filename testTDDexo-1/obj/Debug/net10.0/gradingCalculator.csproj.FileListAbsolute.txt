@@ -1,0 +1,14 @@
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\bin\Debug\net10.0\gradingCalculator.exe
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\bin\Debug\net10.0\gradingCalculator.deps.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\bin\Debug\net10.0\gradingCalculator.runtimeconfig.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\bin\Debug\net10.0\gradingCalculator.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\bin\Debug\net10.0\gradingCalculator.pdb
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.AssemblyInfoInputs.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.AssemblyInfo.cs
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\refint\gradingCalculator.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.pdb
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\gradingCalculator.genruntimeconfig.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\testTDDexo-1\obj\Debug\net10.0\ref\gradingCalculator.dll

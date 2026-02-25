@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="gradingCalculator.Tests/gradingCalculator.Tests.csproj" />
+  <Project Path="testTDDexo-1/gradingCalculator.csproj" />
+</Solution>

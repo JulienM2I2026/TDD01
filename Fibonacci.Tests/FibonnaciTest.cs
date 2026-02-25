@@ -70,4 +70,35 @@ public class FibonnaciTest
             Assert.IsTrue(series[i] >= series[i - 1]);
         }
     }
+
+    [TestMethod]
+    [DataRow(1,0)]
+    [DataRow(6, 3)]
+    public void WhenFibo_Contains(int range, int contains)
+    {
+        SetUp(range);
+        CollectionAssert.Contains(fibo.GetFibSeries(), contains);
+    }
+
+    [TestMethod]
+    [DataRow(1, 1)]
+    [DataRow(6, 6)]
+    public void WhenFibo_Length(int range, int lengthExpected)
+    {
+        SetUp(range);
+        int length = fibo.GetFibSeries().Count();
+        Assert.AreEqual(lengthExpected, length);
+    }
+
+    [TestMethod]
+    [DataRow(6, new int[] { 0, 1, 1, 2, 3, 5 })]
+    [DataRow(6, new int[] { 0, 1, 1 })]
+    [DataRow(6, new int[] { 0, 1, 1, 2, 3, 7 })]
+    public void WhenFibo_SubSet(int range, int[] subset)
+    {
+        SetUp(range);
+        CollectionAssert.IsSubsetOf(subset, fibo.GetFibSeries().ToList());
+    }
+
+
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Fibonnaci")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ae1c1591ac587fb9447b7c1534f1352d2b3a5be")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+168bd1dda0cc40cfd2d199da6d4873264fba5e74")]
 [assembly: System.Reflection.AssemblyProductAttribute("Fibonnaci")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Fibonnaci")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

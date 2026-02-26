@@ -1,0 +1,15 @@
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\bin\Debug\net10.0\RechercheVilleExo.exe
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\bin\Debug\net10.0\RechercheVilleExo.deps.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\bin\Debug\net10.0\RechercheVilleExo.runtimeconfig.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\bin\Debug\net10.0\RechercheVilleExo.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\bin\Debug\net10.0\RechercheVilleExo.pdb
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.AssemblyInfoInputs.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.AssemblyInfo.cs
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.sourcelink.json
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\refint\RechercheVilleExo.dll
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.pdb
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\RechercheVilleExo.genruntimeconfig.cache
+C:\Users\Administrateur\Documents\exercices\git\testTDDexo-1\RechercheVille\obj\Debug\net10.0\ref\RechercheVilleExo.dll

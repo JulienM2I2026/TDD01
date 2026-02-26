@@ -93,7 +93,6 @@ public class FibonnaciTest
     [TestMethod]
     [DataRow(6, new int[] { 0, 1, 1, 2, 3, 5 })]
     [DataRow(6, new int[] { 0, 1, 1 })]
-    [DataRow(6, new int[] { 0, 1, 1, 2, 3, 7 })]
     public void WhenFibo_SubSet(int range, int[] subset)
     {
         SetUp(range);
